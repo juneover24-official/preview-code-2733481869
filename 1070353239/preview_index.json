@@ -1,7 +1,7 @@
 {
   "qq_number": "2733481869",
   "group_number": "1070353239",
-  "updated_at": "2026-12-07T16:34:47+00:00",
+  "updated_at": "2026-12-07T16:35:18+00:00",
   "skins": [
     {
       "name": "郁の贴纸年36",
@@ -291,18 +291,18 @@
       "file_id": "52293915"
     },
     {
-      "name": "郁の贴纸年56",
-      "file": "郁の贴纸年56.bdi",
-      "thumb": "郁の贴纸年56.bdi_py_26_light_thumb.png",
-      "full": "郁の贴纸年56.bdi_py_26_light_thumb.png",
-      "file_id": "52405400"
-    },
-    {
       "name": "郁の贴纸年55",
       "file": "郁の贴纸年55.bdi",
       "thumb": "郁の贴纸年55.bdi_py_26_light_thumb.png",
       "full": "郁の贴纸年55.bdi_py_26_light_thumb.png",
       "file_id": "52293905"
+    },
+    {
+      "name": "郁の贴纸年56",
+      "file": "郁の贴纸年56.bdi",
+      "thumb": "郁の贴纸年56.bdi_py_26_light_thumb.png",
+      "full": "郁の贴纸年56.bdi_py_26_light_thumb.png",
+      "file_id": "52405400"
     }
   ]
 }
