@@ -1,7 +1,7 @@
 {
   "qq_number": "2733481869",
   "group_number": "1070353239",
-  "updated_at": "2026-12-09T03:56:28+00:00",
+  "updated_at": "2026-12-13T11:14:35+00:00",
   "skins": [
     {
       "name": "郁の贴纸年36",
@@ -345,6 +345,13 @@
       "thumb": "郁の贴纸年58.bds_py_26_light_thumb.png",
       "full": "郁の贴纸年58.bds_py_26_light_thumb.png",
       "file_id": "52551427"
+    },
+    {
+      "name": "郁の贴纸年60",
+      "file": "郁の贴纸年60.bds",
+      "thumb": "郁の贴纸年60.bds_py_26_light_thumb.png",
+      "full": "郁の贴纸年60.bds_py_26_light_thumb.png",
+      "file_id": "52475974"
     }
   ]
 }
